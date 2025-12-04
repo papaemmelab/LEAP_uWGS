@@ -1,0 +1,20 @@
+	isabl ID	Purity	Disease	Event	Type	Type II	Platform	Karyo Event Methaphases	Karyo Total Methaphases	Detected
+0	IID_H210973	No CNVs	AML	Tri8	CNV	GAIN	Karyo	17.0	20.0	Non Detected
+1	IID_H210973	No CNVs	AML	Tri12	CNV	GAIN	Karyo	17.0	20.0	Non Detected
+2	IID_H210973	No CNVs	AML	Tri16	CNV	GAIN	Karyo	17.0	20.0	Non Detected
+3	IID_H210973	No CNVs	AML	Tri20	CNV	GAIN	Karyo	17.0	20.0	Non Detected
+4	IID_H210973	No CNVs	AML	Tri22	CNV	GAIN	Karyo	4.0	20.0	Non Detected
+5	IID_H210973	No CNVs	AML	Tri4	CNV	GAIN	Karyo	5.0	20.0	Non Detected
+6	IID_H210973	No CNVs	AML	Tri5	CNV	GAIN	Karyo	3.0	20.0	Non Detected
+7	IID_H210973	No CNVs	AML	16 Loss	CNV	LOSS	Karyo	2.0	20.0	Non Detected
+8	IID_H210973	No CNVs	AML	t(1;3)(p34;p21)	SV	TRA	Karyo	2.0	20.0	Non Detected
+9	IID_H210973	No CNVs	AML	der(4)(11qter->11q23::10p11.2->10p11.2::4p14 - >4qter), der(10)(4pter->4p14::10p11.2 >10qter)			Karyo	3.0	20.0	Non Detected
+10	IID_H210978	0.75	BPDCN	del(3)(q22q26.2)	CNV	LOSS	Karyo	15.0	21.0	Non Detected
+11	IID_H210984	0.15	B-ALL	Tri6	CNV	GAIN	Karyo	4.0	20.0	Non Detected
+12	IID_H210984	0.15	B-ALL	Tri8	CNV	GAIN	Karyo	4.0	20.0	Non Detected
+13	IID_H211084	0.99	AML	inv(2)(p23q31)	SV	INV	Karyo	5.0	20.0	Non Detected
+14	IID_H211084	0.99	AML	der(X)t(X;1)(q22-24;q21)	SV	TRA	Karyo	16.0	20.0	Non Detected
+15	IID_H211084	0.99	AML	der(21)t(7;21)(p12;p11.2)	SV	TRA	Karyo	16.0	20.0	Non Detected
+16	IID_H211101	No CNVs	AML	Tri13	CNV	GAIN	Karyo	8.0	20.0	Non Detected
+17	IID_H211101	No CNVs	AML	i(13)(q10)	CNV	GAIN	Karyo	8.0	20.0	Non Detected
+18	IID_H211124	0.94	B-ALL	der(17)t(9;17)(p13;-11.2)	SV	TRA	Karyo	6.0	20.0	Non Detected
